@@ -32,8 +32,8 @@ blink_interval = 500
 program = "/bin/zsh" # Change to "/bin/zsh" if you use Zsh
 
 [colors.primary]
-background = "#1e1e1e"
-foreground = "#ebebeb"
+background = "#181818"
+foreground = "#eceff4"
 
 [mouse]
 hide_when_typing = true
